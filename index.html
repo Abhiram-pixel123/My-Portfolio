@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Gangapuram Abhiram - B.Tech CSE Student & Machine Learning Practitioner Portfolio. Discover interactive projects in Computer Vision, AR, and Deep Learning.">
+  <title>Gangapuram Abhiram | ML Developer Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Custom Glowing Cursor -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Background Particle Engine -->
+  <div class="background-canvas-container">
+    <canvas id="particleCanvas"></canvas>
+  </div>
+
+  <!-- Floating Background Orbs for Parallax Depth -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- Sticky Glassmorphism Header -->
+  <header class="navbar-header">
+    <div class="navbar-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-accent">&lt;</span>ABHI<span class="logo-accent">.ml /&gt;</span>
+      </a>
+
+      <!-- Mobile Nav Toggle -->
+      <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-controls="primary-navigation"
+        aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="primary-navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content text-center">
+        <div class="badge-container scroll-reveal" data-reveal="fade-down">
+          <span class="hero-badge"><i data-lucide="terminal" class="badge-icon"></i> Ready to build</span>
+        </div>
+        <h1 class="hero-title scroll-reveal" data-reveal="fade-up">
+          Hi, I'm <br><span class="highlight-text">Gangapuram Abhiram</span>
+        </h1>
+        <h2 class="hero-subtitle scroll-reveal" data-reveal="fade-up" data-delay="200">
+          <span class="typewriter-text" id="typewriter"></span><span class="cursor-cursor">|</span>
+        </h2>
+        <p class="hero-tagline scroll-reveal" data-reveal="fade-up" data-delay="300">
+          CSE Student specializing in Machine Learning, Computer Vision, and highly interactive software.
+        </p>
+        <div class="hero-actions scroll-reveal" data-reveal="fade-up" data-delay="400">
+          <a href="#projects" class="btn btn-primary btn-glow">
+            <span>View My Work</span>
+            <i data-lucide="arrow-down-right" class="btn-icon"></i>
+          </a>
+          <!-- Link email address for resume or mock link to show CTA -->
+          <a href="mailto:abhiram.gangapuram@gmail.com?subject=Resume Request" class="btn btn-secondary">
+            <span>Get Resume</span>
+            <i data-lucide="download" class="btn-icon"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Parallax/Interactive Floating Grid overlay -->
+      <div class="hero-grid-overlay"></div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll Down</span>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title scroll-reveal" data-reveal="fade-up">About <span class="highlight-text">Me</span>
+          </h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Glowing Avatar Card -->
+          <div class="about-left scroll-reveal" data-reveal="fade-right">
+            <div class="avatar-card-wrapper">
+              <div class="avatar-card">
+                <div class="avatar-inner">
+                  <div class="avatar-glow-ring"></div>
+                  <span class="avatar-text">GA</span>
+                </div>
+                <div class="avatar-meta">
+                  <h3>G. Abhiram</h3>
+                  <p>Secunderabad, Hyderabad</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Bio & Skill Badges -->
+          <div class="about-right scroll-reveal" data-reveal="fade-left" data-delay="200">
+            <div class="bio-card glass-card">
+              <h3 class="card-subtitle"><i data-lucide="cpu" class="card-icon-inline"></i> Engineering & AI</h3>
+              <p class="bio-text">
+                I am a <strong>3rd-year B.Tech Computer Science Engineering</strong> student at <strong>Malla Reddy
+                  Engineering College (MREC)</strong>, Hyderabad. My passion is translating theoretical ML concepts into
+                solid, working software pipelines.
+              </p>
+              <p class="bio-text">
+                Instead of focusing just on classroom theories, I've designed and executed systems using
+                <strong>supervised learning, CNNs, computer vision, and model evaluation</strong>. From creating gesture
+                classifiers with 90%+ accuracy to building interactive campus navigation systems, I build tools that
+                yield real, measurable outcomes.
+              </p>
+
+              <div class="about-quick-info">
+                <div class="info-item">
+                  <span class="info-label">College</span>
+                  <span class="info-value">Malla Reddy Engineering College</span>
+                </div>
+                <div class="info-item">
+                  <span class="info-label">CGPA</span>
+                  <span class="info-value accent-text">8.2 / 10</span>
+                </div>
+              </div>
+
+              <h4 class="sub-heading">Featured Skillsets</h4>
+              <div class="skills-pill-container">
+                <span class="skill-badge"><i data-lucide="code-2" class="badge-icon"></i> Python</span>
+                <span class="skill-badge"><i data-lucide="brain" class="badge-icon"></i> PyTorch</span>
+                <span class="skill-badge"><i data-lucide="eye" class="badge-icon"></i> OpenCV</span>
+                <span class="skill-badge"><i data-lucide="bar-chart-3" class="badge-icon"></i> Scikit-learn</span>
+                <span class="skill-badge"><i data-lucide="braces" class="badge-icon"></i> JavaScript</span>
+                <span class="skill-badge"><i data-lucide="git-branch" class="badge-icon"></i> Git</span>
+                <span class="skill-badge"><i data-lucide="image" class="badge-icon"></i> Computer Vision</span>
+                <span class="skill-badge"><i data-lucide="network" class="badge-icon"></i> CNNs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Projects Section (3D Card Flips) -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title scroll-reveal" data-reveal="fade-up">Featured <span
+              class="highlight-text">Projects</span></h2>
+          <p class="section-subtitle scroll-reveal" data-reveal="fade-up" data-delay="100">Hover over the cards to flip
+            and see project performance metrics and milestones.</p>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Card 1: AI Sign Language Detection -->
+          <div class="project-card-3d scroll-reveal" data-reveal="fade-up">
+            <div class="card-3d-inner">
+              <!-- Front Side -->
+              <div class="card-3d-front glass-card">
+                <div class="card-glow-overlay"></div>
+                <div class="project-icon-box">
+                  <i data-lucide="hand" class="project-icon"></i>
+                </div>
+                <h3 class="project-title">AI Sign Language Detection</h3>
+                <div class="project-tags">
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">OpenCV</span>
+                  <span class="tag">CNN</span>
+                </div>
+                <p class="project-summary">
+                  A high-performance real-time sign language gesture recognition system built on a custom Convolutional
+                  Neural Network.
+                </p>
+                <div class="flip-hint">
+                  <i data-lucide="rotate-3d" class="hint-icon"></i> Hover to Flip
+                </div>
+              </div>
+              <!-- Back Side -->
+              <div class="card-3d-back glass-card">
+                <h3 class="project-title-back">Performance Metrics</h3>
+                <ul class="project-bullets">
+                  <li><span class="bullet-highlight">90%+ Accuracy</span> on complex real-time gesture classes</li>
+                  <li>Real-time processing at <span class="bullet-highlight">25 FPS on CPU</span> (optimized pipelines)
+                  </li>
+                  <li><span class="bullet-highlight">35% Model Size Reduction</span> achieved through parameter pruning
+                  </li>
+                  <li>Trained on a dataset of <span class="bullet-highlight">2,000+ hand images</span></li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/Abhiram-pixel123" target="_blank" class="project-link-btn">
+                    <span>Source Code</span>
+                    <i data-lucide="github" class="link-icon"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: AR Campus Navigation + Chatbot -->
+          <div class="project-card-3d scroll-reveal" data-reveal="fade-up" data-delay="150">
+            <div class="card-3d-inner">
+              <!-- Front Side -->
+              <div class="card-3d-front glass-card">
+                <div class="card-glow-overlay"></div>
+                <div class="project-icon-box">
+                  <i data-lucide="navigation" class="project-icon"></i>
+                </div>
+                <h3 class="project-title">AR Campus Navigation + Chatbot</h3>
+                <div class="project-tags">
+                  <span class="tag">AR.js</span>
+                  <span class="tag">NLP</span>
+                  <span class="tag">WebAR</span>
+                </div>
+                <p class="project-summary">
+                  A web-based augmented reality indoor navigation helper paired with a conversational rule-based AI FAQ
+                  assistant.
+                </p>
+                <div class="flip-hint">
+                  <i data-lucide="rotate-3d" class="hint-icon"></i> Hover to Flip
+                </div>
+              </div>
+              <!-- Back Side -->
+              <div class="card-3d-back glass-card">
+                <h3 class="project-title-back">Performance Metrics</h3>
+                <ul class="project-bullets">
+                  <li>Improves student wayfinding speeds by <span class="bullet-highlight">40%</span></li>
+                  <li>Successfully resolved <span class="bullet-highlight">200+ queries</span> during live testing</li>
+                  <li>Covers over <span class="bullet-highlight">95% of common campus FAQs</span></li>
+                  <li>Designed and built solo from scratch in just <span class="bullet-highlight">6 weeks</span></li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/Abhiram-pixel123" target="_blank" class="project-link-btn">
+                    <span>Source Code</span>
+                    <i data-lucide="github" class="link-icon"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Smart Visitor Access Management -->
+          <div class="project-card-3d scroll-reveal" data-reveal="fade-up" data-delay="300">
+            <div class="card-3d-inner">
+              <!-- Front Side -->
+              <div class="card-3d-front glass-card">
+                <div class="card-glow-overlay"></div>
+                <div class="project-icon-box">
+                  <i data-lucide="user-check" class="project-icon"></i>
+                </div>
+                <h3 class="project-title">Smart Visitor Access</h3>
+                <div class="project-tags">
+                  <span class="tag">Face Recognition</span>
+                  <span class="tag">Python</span>
+                  <span class="tag">OpenCV</span>
+                </div>
+                <p class="project-summary">
+                  An automated biometric checking and visitor log system utilizing face recognition for high security
+                  and efficiency.
+                </p>
+                <div class="flip-hint">
+                  <i data-lucide="rotate-3d" class="hint-icon"></i> Hover to Flip
+                </div>
+              </div>
+              <!-- Back Side -->
+              <div class="card-3d-back glass-card">
+                <h3 class="project-title-back">Performance Metrics</h3>
+                <ul class="project-bullets">
+                  <li>Achieved <span class="bullet-highlight">96% Precision</span> rate under testing conditions</li>
+                  <li>Sub-second identification speed (<span class="bullet-highlight">&lt; 1s</span>)</li>
+                  <li>Robustly holds database of <span class="bullet-highlight">10,000+ entry logs</span></li>
+                  <li>Completely <span class="bullet-highlight">replaced paper logs</span> at the department block</li>
+                </ul>
+                <div class="project-links">
+                  <a href="https://github.com/Abhiram-pixel123" target="_blank" class="project-link-btn">
+                    <span>Source Code</span>
+                    <i data-lucide="github" class="link-icon"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section (Interactive Grid Layout) -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title scroll-reveal" data-reveal="fade-up">Technical <span
+              class="highlight-text">Arsenal</span></h2>
+          <p class="section-subtitle scroll-reveal" data-reveal="fade-up" data-delay="100">Click or hover to inspect
+            specific skills and conceptual competencies.</p>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="skills-container">
+          <!-- Skill Group 1: Languages -->
+          <div class="skill-category-card glass-card scroll-reveal" data-reveal="fade-right">
+            <h3 class="category-title"><i data-lucide="code" class="category-icon"></i> Languages</h3>
+            <div class="skills-grid-mini">
+              <div class="skill-node">
+                <span class="skill-node-name">Python</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 90%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">JavaScript</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 80%;"></span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Group 2: ML & Deep Learning -->
+          <div class="skill-category-card glass-card scroll-reveal" data-reveal="fade-up">
+            <h3 class="category-title"><i data-lucide="activity" class="category-icon"></i> ML & Deep Learning</h3>
+            <div class="skills-grid-mini">
+              <div class="skill-node">
+                <span class="skill-node-name">PyTorch</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 85%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">OpenCV</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 85%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">Scikit-learn</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 80%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">CNNs</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 85%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">Transfer Learning</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 75%;"></span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Group 3: Concepts -->
+          <div class="skill-category-card glass-card scroll-reveal" data-reveal="fade-left">
+            <h3 class="category-title"><i data-lucide="layers" class="category-icon"></i> Concepts</h3>
+            <div class="skills-grid-mini">
+              <div class="skill-node">
+                <span class="skill-node-name">Supervised Learning</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 90%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">Computer Vision</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 85%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">Model Evaluation</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 80%;"></span></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Group 4: Tools -->
+          <div class="skill-category-card glass-card scroll-reveal" data-reveal="fade-up" data-delay="150">
+            <h3 class="category-title"><i data-lucide="tool" class="category-icon"></i> Tools</h3>
+            <div class="skills-grid-mini">
+              <div class="skill-node">
+                <span class="skill-node-name">Git</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 85%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">Google Colab</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 90%;"></span></span>
+              </div>
+              <div class="skill-node">
+                <span class="skill-node-name">VS Code</span>
+                <span class="skill-node-bar"><span class="bar-fill" style="width: 90%;"></span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Experience & Achievements Section -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title scroll-reveal" data-reveal="fade-up">Milestones & <span
+              class="highlight-text">Journey</span></h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Timeline Entry 1 -->
+          <div class="timeline-item scroll-reveal" data-reveal="fade-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Aug 2024 – May 2025</span>
+              <h3 class="timeline-role">AI Development Intern</h3>
+              <h4 class="timeline-company">MREC R&D Cell</h4>
+              <p class="timeline-description">
+                Mentored 15+ junior students on fundamental machine learning principles and model compilation pipelines.
+                Achieved an 80% project completion rate for the team under mentorship, driving direct lab development
+                outputs.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Entry 2 -->
+          <div class="timeline-item scroll-reveal" data-reveal="fade-left" data-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2024</span>
+              <h3 class="timeline-role">2nd Place (Silver Medalist)</h3>
+              <h4 class="timeline-company">MREC Inter-Level Hackathon</h4>
+              <p class="timeline-description">
+                Competed against 24 teams in an intense 24-hour development sprint. Built and optimized a predictive
+                model MVP matching high validation goals under constraints.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Entry 3 -->
+          <div class="timeline-item scroll-reveal" data-reveal="fade-right" data-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2024</span>
+              <h3 class="timeline-role">Active Participant</h3>
+              <h4 class="timeline-company">Vishesh-2K24 Upskills & AI Mentorship</h4>
+              <p class="timeline-description">
+                Completed hands-on mentorship workshops in advanced neural network deployments, hardware acceleration
+                setups, and model tracking workflows.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title scroll-reveal" data-reveal="fade-up">Let's <span
+              class="highlight-text animate-underline">Connect</span></h2>
+          <p class="section-subtitle scroll-reveal" data-reveal="fade-up" data-delay="100">Have a challenging problem to
+            solve? Let's discuss how we can build it.</p>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="contact-wrapper glass-card scroll-reveal" data-reveal="fade-up">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <i data-lucide="mail" class="contact-icon"></i>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">Email Me</span>
+                <a href="mailto:abhiram.gangapuram@gmail.com" class="contact-link">abhiram.gangapuram@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <i data-lucide="phone" class="contact-icon"></i>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">Call Me</span>
+                <a href="tel:+918121216444" class="contact-link">+91 8121216444</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <i data-lucide="github" class="contact-icon"></i>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Abhiram-pixel123" target="_blank"
+                  class="contact-link">github.com/Abhiram-pixel123</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon-box">
+                <i data-lucide="map-pin" class="contact-icon"></i>
+              </div>
+              <div class="contact-text">
+                <span class="contact-label">Location</span>
+                <span class="contact-link-static">Secunderabad, Hyderabad</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Interactive Form -->
+          <form class="contact-form" id="contactForm" method="POST">
+            <!-- Web3Forms Access Key - Get a free key at https://web3forms.com/ -->
+            <input type="hidden" name="access_key" value="051bb669-ea16-4755-9563-15feb69ee11f">
+            <!-- Honeypot Spam Protection -->
+            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+            <div class="form-group">
+              <input type="text" id="name" name="name" class="form-input" placeholder=" " required autocomplete="name">
+              <label for="name" class="form-label">Your Name</label>
+              <div class="input-focus-line"></div>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" name="email" class="form-input" placeholder=" " required
+                autocomplete="email">
+              <label for="email" class="form-label">Email Address</label>
+              <div class="input-focus-line"></div>
+            </div>
+
+            <div class="form-group">
+              <textarea id="message" name="message" class="form-input textarea-input" placeholder=" " required
+                autocomplete="off"></textarea>
+              <label for="message" class="form-label">Message</label>
+              <div class="input-focus-line"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-glow submit-btn">
+              <span>Send Message</span>
+              <i data-lucide="send" class="btn-icon"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="portfolio-footer">
+    <div class="container text-center">
+      <p class="copyright">&copy; 2026 Gangapuram Abhiram. Built with pure code and ML passion.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
