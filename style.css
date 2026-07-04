@@ -758,11 +758,6 @@ body {
   height: 420px;
   perspective: 1500px;
   position: relative;
-  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
-}
-
-.project-card-3d:hover {
-  transform: translateY(-5px);
 }
 
 .card-3d-inner {
@@ -774,9 +769,9 @@ body {
   transform-style: preserve-3d;
 }
 
-/* Hover rotation */
+/* Hover rotation & float lift combined on the inner container */
 .project-card-3d:hover .card-3d-inner {
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) translateY(-5px);
 }
 
 /* Front & Back positions */
